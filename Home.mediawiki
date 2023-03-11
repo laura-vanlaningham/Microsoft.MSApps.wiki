@@ -9,7 +9,6 @@ badge.bundled.js"></script>
 windowMode="popup" theme="auto" size="large"></
 ms-store-badge>
 
-
 <script type="module" 
 src="https://get.microsoft.com/badge/ms-store-
 badge.bundle.js"></script>
@@ -18,7 +17,7 @@ badge.bundle.js"></script>
   language="en"
   animation="on">
 <ms-store-badge>
-
-[OneDrive App Developer Root](Https://OneDrive.live.com/?id=root&cid=C017D4886320A2EE)
+OneDrive
+Https://OneDrive.live.com/?id=root&cid=C017D4886320A2EE
 
 ***
